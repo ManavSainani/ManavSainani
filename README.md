@@ -85,4 +85,3 @@ A Java algorithmic project exploring pathfinding and pursuit behavior through gh
 ## Connect
 
 - [LinkedIn](https://www.linkedin.com/in/manav-sainani/)
-- [GitHub](https://github.com/ManavSainani)
