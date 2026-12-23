@@ -61,12 +61,6 @@ Collaborated face-to-face with the client through an interactive redesign proces
 
 **Tech:** Next.js · Tailwind CSS · Vercel
 
-### [Weather Dashboard](https://github.com/ManavSainani/weather-dashboard)
-
-A Python desktop application that retrieves and displays current weather information for searched cities using the OpenWeatherMap API.
-
-**Tech:** Python · PyQt5 · OpenWeatherMap API
-
 ### [PacMan AI](https://github.com/ManavSainani/PacMan)
 
 A Java algorithmic project exploring pathfinding and pursuit behavior through ghosts that use different search strategies, including BFS, A*, and Depth-Limited Search.
